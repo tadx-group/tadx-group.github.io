@@ -7,17 +7,24 @@
 #       url:   # URL associée au texte, par ex https://blabla
 #     - title: # Deuxième ressource et ainsi de suite
 #       url: 
+- date: 19/01/2027
+  post: 2027-01-19-72-eme-event
+  title: "Souveraineté numérique, </br>quelles solutions pour quels enjeux ?"
+  #img: /img/event72/ambre.jpg
+  resources:
+    - title: Slides d'Ambre
+      url: 
+    - title: La vidéo de la conférence
+      url: 
 - date: 08/12/2026
   post: 2026-12-08-71-eme-event
   title: "Neurodiversité : Voyage au cœur des cerveaux atypiques</br> (et peut-être du vôtre !)"
-  #img: /img/event71/amelie.jpg
+  img: /img/event71/amelie.jpg
   resources:
     - title: Slides d'Amelie
       url: 
     - title: La vidéo de la conférence
-      url: 
-    - title: Les slides TADx
-      url: 
+      url: https://youtu.be/3zUD_5r9c6c
 - date: 09/11/2026
   post: 2026-11-09-70-eme-event
   title: "Object Calisthenics : </br>simplifier le code pour retrouver le métier"
@@ -25,10 +32,6 @@
   resources:
     - title: Slides de Jacqueline
       url: https://drive.google.com/file/d/1wZ6-y0BZJt_IXHqa2xQ-Olkj1jRQa43V/view?usp=sharing
-    - title: La vidéo de la conférence
-      url: https://youtu.be/TGfwd0AYyNk
-    - title: Les slides TADx
-      url: 
 - date: 12/10/2026
   post: 2026-10-12-69-eme-event
   title: "Que la Force (du Changement) soit avec toi !"
@@ -38,8 +41,6 @@
       url: https://github.com/StephaneTrebel/presentations/blob/main/que-la-force-du-changement-soit-avec-toi/slides-tadx.pdf
     - title: La vidéo de la conférence
       url: https://youtu.be/P-y-_CdAtsA
-    - title: Les slides TADx
-      url: 
 - date: 30/06/2026
   post: 2026-06-30-68-eme-event
   title: "Comme Alice, osez suivre le lapin blanc et plongez </br> dans la JVM pour comprendre son fonctionnement"
@@ -49,8 +50,6 @@
       url: https://adessaigne.github.io/talks/alice-jvm/
     - title: La vidéo de la conférence
       url: https://youtu.be/7P_3FI2C8u8
-    - title: Les slides TADx
-      url: 
 - date: 26/05/2026
   post: 2026-05-26-67-eme-event
   title: "🏴‍☠️ Fun with (feature) flags"
@@ -60,8 +59,6 @@
       url: 
     - title: La vidéo de la conférence
       url: https://youtu.be/aoZrbOUYVYA
-    - title: Les slides TADx
-      url: 
 - date: 28/04/2026
   post: 2026-04-28-66-eme-event
   title: "Architectures multi-agents: plus d'agents, plus de chaos!"
